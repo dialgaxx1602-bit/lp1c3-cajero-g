@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modelo JS</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    <div class="atm-container">
+        <h1>Cajero Automatico</h1>
+        
+        <div class="screen">
+            <p>Saldo:</p>
+            <div class="balance-container">
+                <span id="balance-text"></span>
+                <button id="toggle-btn">Mostrar</button>
+            </div>
+        </div>
+        <div class="controls">
+            <input type="number" id="amount-input" placeholder="">
+            <div class="buttons">
+                <button onclick="depositar()" class="btn-dep">Depositar</button>
+                <button onclick="retirar()" class="btn-ret">Retirar</button>
+            </div>
+        </div>
+
+        <p id="message"></p>
+    </div>
+    <script src="js/script.js"></script>
+</body>
+</html>
